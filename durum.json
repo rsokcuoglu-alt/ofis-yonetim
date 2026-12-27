@@ -1,0 +1,177 @@
+{
+ "10": {
+  "done": [],
+  "epoch": 0,
+  "last_step": 0,
+  "lease_until": null,
+  "notified": [
+   "onay:ONAY 10 a7befe897afd"
+  ],
+  "owner": null,
+  "revisions": 0,
+  "seen": [],
+  "since": "2026-12-27T01:13:25Z",
+  "state": "onayli",
+  "version": "v1"
+ },
+ "5": {
+  "done": [
+   8100714815,
+   8100759884,
+   8100803781
+  ],
+  "epoch": 1,
+  "last_step": 0,
+  "lease_until": null,
+  "notified": [],
+  "owner": "yerel",
+  "revisions": 0,
+  "seen": [
+   "5:v1:0:0:al",
+   "5:v1:1:0:teslim",
+   "5:v1:1:0:kabul"
+  ],
+  "since": "2026-12-26T18:47:53Z",
+  "starts": [
+   {
+    "at": "2026-12-26T18:53:59.711852+00:00",
+    "provider": "codex"
+   }
+  ],
+  "state": "kabul",
+  "version": "v1"
+ },
+ "6": {
+  "done": [
+   8100782658,
+   8100825298,
+   8100825635,
+   8100869525
+  ],
+  "epoch": 1,
+  "last_step": 0,
+  "lease_until": null,
+  "notified": [],
+  "owner": "yerel",
+  "revisions": 0,
+  "seen": [
+   "6:v1:0:0:al",
+   "6:v1:1:0:teslim",
+   "6:v1:1:0:kabul"
+  ],
+  "since": "2026-12-26T18:47:55Z",
+  "starts": [
+   {
+    "at": "2026-12-26T18:57:29.873327+00:00",
+    "provider": "codex"
+   }
+  ],
+  "state": "kabul",
+  "version": "v1"
+ },
+ "7": {
+  "done": [
+   8100847458,
+   8100891238,
+   8100934868
+  ],
+  "epoch": 1,
+  "last_step": 0,
+  "lease_until": null,
+  "notified": [],
+  "owner": "yerel",
+  "revisions": 0,
+  "seen": [
+   "7:v1:0:0:al",
+   "7:v1:1:0:teslim",
+   "7:v1:1:0:kabul"
+  ],
+  "since": "2026-12-26T18:47:58Z",
+  "starts": [
+   {
+    "at": "2026-12-26T19:00:54.585220+00:00",
+    "provider": "codex"
+   }
+  ],
+  "state": "kabul",
+  "version": "v1"
+ },
+ "8": {
+  "done": [
+   8101332553,
+   8101375021,
+   8102162311,
+   8102301870,
+   8102319158,
+   8102362412
+  ],
+  "epoch": 2,
+  "flagged_at": "2026-12-26T20:08:17.074195+00:00",
+  "last_step": 1,
+  "lease_until": null,
+  "notified": [
+   "devir:1"
+  ],
+  "owner": "claude-yedek",
+  "revisions": 0,
+  "seen": [
+   "8:v1:0:0:al",
+   "8:v1:1:1:adim",
+   "8:v1:1:0:al",
+   "8:v1:2:0:teslim",
+   "8:v1:2:0:kabul"
+  ],
+  "since": "2026-12-26T19:22:09Z",
+  "starts": [
+   {
+    "at": "2026-12-26T19:25:38.489077+00:00",
+    "provider": "codex"
+   },
+   {
+    "at": "2026-12-26T20:08:17.074195+00:00",
+    "provider": "claude"
+   }
+  ],
+  "state": "kabul",
+  "version": "v1"
+ },
+ "9": {
+  "done": [
+   8103116558,
+   8103158741,
+   8103372929,
+   8103387635,
+   8103413981,
+   8103432376
+  ],
+  "epoch": 2,
+  "flagged_at": "2026-12-26T21:11:48.505295+00:00",
+  "last_step": 1,
+  "lease_until": null,
+  "notified": [
+   "devir:1"
+  ],
+  "owner": "claude-yedek",
+  "revisions": 0,
+  "seen": [
+   "9:v1:0:0:al",
+   "9:v1:1:1:adim",
+   "9:v1:1:0:al",
+   "9:v1:2:0:teslim",
+   "9:v1:2:0:kabul"
+  ],
+  "since": "2026-12-26T20:54:06Z",
+  "starts": [
+   {
+    "at": "2026-12-26T20:58:28.817621+00:00",
+    "provider": "codex"
+   },
+   {
+    "at": "2026-12-26T21:11:48.505295+00:00",
+    "provider": "claude"
+   }
+  ],
+  "state": "kabul",
+  "version": "v1"
+ }
+}

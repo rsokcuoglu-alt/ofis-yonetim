@@ -1,0 +1,22 @@
+# rsokcuoglu-alt/ofis-yonetim deposunda .github/workflows/kontrol.yml olarak durur.
+name: kontrol
+on:
+  schedule:
+    - cron: "7,17,27,37,47,57 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: ofis-kontrol
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 controller.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          KART_DEPOSU: eksenoperasyon-svg/ofis-kayit
+          OFIS_ANAHTAR: ${{ secrets.OFIS_ANAHTAR }}
